@@ -1,0 +1,8 @@
+{
+  "image_threshold": 0.08802088901400566,
+  "pixel_threshold": 0.09573709964752197,
+  "image_size": 256,
+  "category": "bottle",
+  "best_validation_loss": 0.009675350040197372,
+  "calibration": "99th percentile image score and 99.5th percentile normal pixel error"
+}
